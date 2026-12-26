@@ -24,17 +24,3 @@
 
 请只操作自己有权使用的账号，并遵守学校的选课安排、教务系统使用规则和适用法律。自动任务的结果以教务系统最终记录为准。项目按现状提供，不保证可用性、成功率或不会受到教务系统变更影响。
 
-# lnuElytra
-
-[![Crates.io Version](https://img.shields.io/crates/v/lnu-elytra)](https://crates.io/crates/lnu-elytra)
-[![PyPI - Version](https://img.shields.io/pypi/v/lnu_elytra)](https://pypi.org/project/lnu_elytra/)
-
-[lnuElytra](https://github.com/mcitem/lnuElytra) 是适用于[岭南师范学院正方教务系统](http://jw.lingnan.edu.cn)的抢选课工具。
-
-[使用文档](https://lnu-elytra.mcitem.net)
-
-[GUI](https://github.com/mcitem/lnu_elytra)
-
-## 许可证
-
-`AGPL-3.0`
